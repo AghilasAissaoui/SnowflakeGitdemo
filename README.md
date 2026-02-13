@@ -1,0 +1,2 @@
+# SnowflakeGitdemo
+depo demo snowflake
